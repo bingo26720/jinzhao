@@ -1,0 +1,19 @@
+{
+  "name": "今朝的工作台",
+  "short_name": "今朝",
+  "description": "交稿倒计时、贴图号日更、项目进度、工时、记账、客户台账",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f0f6fc",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
